@@ -90,10 +90,10 @@ The engx moving-trolley example sends framex deck reactions to trussx. [Example 
 ## Reference
 
 - [API documentation](https://docs.rs/framex)
-- [Source](https://github.com/cmccomb/engx/tree/main/crates/framex)
-- [engx workspace](https://github.com/cmccomb/engx)
+- [Source](https://github.com/cmccomb/framex)
+- [engx umbrella](https://github.com/cmccomb/engx)
 - [Frame element stiffness matrices](https://people.duke.edu/~hpgavin/cee421/frame-element.pdf)
 
 ## License
 
-[MIT](https://github.com/cmccomb/engx/blob/main/crates/framex/LICENSE)
+[MIT](./LICENSE)
