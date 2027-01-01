@@ -56,6 +56,10 @@ Use SI units and apply self-weight as an explicit load. The dense solver
 assumes small displacements and linear elastic prismatic members. Add
 joints for point loads or section changes along a span.
 
+## Cookbook
+
+[Cantilever displacement and root moment](COOKBOOK.md) with a runnable example and reference results.
+
 ## Examples
 
 The spatial cantilever combines vertical bending with torsion.
